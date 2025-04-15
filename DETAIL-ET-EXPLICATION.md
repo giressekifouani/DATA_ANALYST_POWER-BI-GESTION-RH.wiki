@@ -1,0 +1,1 @@
+![RECAP TABLEAU DE BORD](https://github.com/giressekifouani/DATA_ANALYST_POWER-BI-GESTION-RH/blob/main/RecapImage.JPG)
